@@ -13,6 +13,10 @@ Panel web de solo lectura para observatorios con Sequence Generator Pro.
 
 > ⚠️ **LAN or VPN only. Never expose it to the internet.** · **Solo en red local o VPN. Nunca abierto a internet.**
 
+![NightDeck for SGP](screenshot.png)
+
+*Simulated data, computer-generated images. · Datos simulados, imágenes generadas por ordenador.*
+
 ---
 
 ## English
